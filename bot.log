@@ -1,0 +1,5 @@
+2026-05-22 17:35:37,054 - database - ERROR - Failed to connect to MongoDB
+2026-05-22 17:36:00,982 - database - WARNING - MongoDB not available during init: ServerSelectionTimeoutError - will retry on first use
+2026-05-22 17:36:02,989 - database - WARNING - MongoDB not available during init: ServerSelectionTimeoutError - will retry on first use
+2026-05-22 17:36:23,564 - database - WARNING - MongoDB not available during init: ServerSelectionTimeoutError - will retry on first use
+2026-05-22 17:36:25,571 - database - WARNING - MongoDB not available during init: ServerSelectionTimeoutError - will retry on first use
